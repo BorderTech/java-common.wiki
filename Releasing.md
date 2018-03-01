@@ -122,7 +122,7 @@ Using WComponents as an example:
 5. Delete the tag wcomponents-parent-[RELEASE_NUMBER] For example to delete a failed build 0.0.1 the commands would be
   -  `git tag --delete wcomponents-parent-0.0.1`
   -  `git push --delete origin wcomponents-parent-0.0.1`
-6. Delete the deployment [tag from GitHub][tags].
+6. Delete the deployment tag from GitHub.
 
 This should get you back to where you started. You probably want to re-sync everything _then_ create a new feature branch ready to start again.
 
