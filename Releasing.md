@@ -104,7 +104,7 @@ The [building] step will have committed the updated `pom.xml` files into your re
 
 ## Release Notes
 
-Once you have successfully completed the release you should head over to [WComponentgs tags][tags] and publish release notes on the `TAG` created by the `Building` step. Look at older releases for examples of what is expected (hint, the changelog entry for your release is essentially pasted into your release notes).
+Once you have successfully completed the release you should head over to [WComponents tags][tags] and publish release notes on the `TAG` created by the `Building` step. Look at older releases for examples of what is expected (hint, the changelog entry for your release is essentially pasted into your release notes).
 
 ## Dealing with failure
 
@@ -119,7 +119,7 @@ Using WComponents as an example:
 2. If the branch made it as far as upstream (so only deployment failed) also delete the [branch fromGitHub][branches].
 3. Remove all `pom.xml.releaseBackup` files (one per module).
 4. Remove `release.properties` (in wcomponents-parent).
-5. Delete the tag wcomponents-parent-[RELEASE_NUMBER] For example to delete a failed build 0.0.1 the commands would be
+5. Delete the tag wcomponents-parent-\[RELEASE_NUMBER\] For example to delete a failed build 0.0.1 the commands would be
   -  `git tag --delete wcomponents-parent-0.0.1`
   -  `git push --delete origin wcomponents-parent-0.0.1`
 6. Delete the deployment tag from GitHub.
@@ -148,3 +148,5 @@ Maybe this would be useful: http://central.sonatype.org/pages/manual-staging-bun
 [sonatype]: https://oss.sonatype.org/
 [sonatype-pgp]: http://central.sonatype.org/pages/working-with-pgp-signatures.html
 [xcode]: https://developer.apple.com/downloads/
+[tags]: https://github.com/BorderTech/wcomponents/tags
+[branches]: https://github.com/BorderTech/wcomponents/branches
