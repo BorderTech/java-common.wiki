@@ -133,7 +133,7 @@ The following have caused failures in the past:
 - not setting up GPG correctly;
 - not setting up the release profile correctly (see above);
 - forgetting to use the release profile;
-- running out of permgen space;
+- running out of permgen space (Java 7 and earlier);
 - network failure (including proxy problems).
 
 ## TODO
