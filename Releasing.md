@@ -79,9 +79,9 @@ Running the mvn release commands below makes changes in Git including your remot
 
 Three release goals are needed and you should ensure you activate the correct profile in your settings.xml. For example if your profile is `sonatype-oss-release`.
 
-`mvn release:clean release:prepare release:perform -Psonatype-oss-release -Darguments="-DskipTests"`
+`mvn release:clean release:prepare release:perform -Psonatype-oss-release -Darguments="-DskipTests -Dbt.qa.skip=true -Dbt.owasp.skip=true"`
 
-_For smaller projects you may wish to omit `-Darguments="-DskipTests"`_
+_For smaller projects you may wish to omit `-Darguments`_
 
 Tests can be skipped because they are run prior to any pull request being merged.
 The release process clones WComponents from GitHub to ensure that the clean code is being released, ensuring the tests have been run.
