@@ -73,9 +73,7 @@ Please ensure you are building using the correct versions of Java and Maven. For
 
 Running the mvn release commands below makes changes in Git including your remote repository. Therefore, make sure you create a new activity branch before running these commands. This also helps for rolling back unsuccessful builds and deploys.
 
-It is recommended projects use [gitflow with pull requests](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) workflow (ie `feature`, `develop`, `release`, `master`, `hotfix` branch paradigm).
-
-More details on the pull request pattern are available [here](https://blog.axosoft.com/pull-requests-gitflow/).
+More information on workflow is available [here](https://github.com/BorderTech/java-common/wiki/Workflow).
 
 ### mvn commands
 
