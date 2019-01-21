@@ -1,5 +1,5 @@
 ## GitHub Flow
-To take full advantage of `Git` and `Github`, `Bordertech` recommend following the [GitHub Flow](https://help.github.com/articles/github-flow/) workflow. GitHub developed this workflow to make it easy to collaborate on projects regardless of their size or technical expertise.
+`Bordertech` recommend following the [GitHub Flow](https://help.github.com/articles/github-flow/) workflow. GitHub developed this workflow to make it easy to collaborate on projects regardless of their size or technical expertise.
 
 ## Summary of workflow
 - Create a branch from the repository.
@@ -11,8 +11,8 @@ To take full advantage of `Git` and `Github`, `Bordertech` recommend following t
 
 ## Tips
 - Anything in the `master` branch is deployable.
-- Use [Pull Requests](https://help.github.com/articles/about-pull-requests/) when merging branches to enforce quality checks.
-- Use [Requires Code Review](https://help.github.com/articles/about-required-reviews-for-pull-requests/) when merging into `master`.
+- Mandate [Pull Requests](https://help.github.com/articles/about-pull-requests/) when merging branches to enforce quality checks.
+- Mandate [Code Reviews](https://help.github.com/articles/about-required-reviews-for-pull-requests/) when merging into `master`.
 - Create a `Release` branch to perform a release as this makes it a lot easier to back out. After a successful release and deploy, merge `Release` into `master`
 - Delete `feature` and `release` branches once merged
 
@@ -27,7 +27,5 @@ For a large piece of development work with a number of team members, it is recom
 Note:- This is similar to the Git Flow paradigm
 
 ## References
-https://help.github.com/articles/github-flow/
-https://githubflow.github.io/
-
-
+- https://help.github.com/articles/github-flow/
+- https://githubflow.github.io/
