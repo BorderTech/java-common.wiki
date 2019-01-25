@@ -80,9 +80,9 @@ More information on workflow is available [here](https://github.com/BorderTech/j
 **Make sure you create a new activity branch before running these commands.**
 
 Three release goals are needed and you should ensure you activate the correct profile in your settings.xml. For example if your profile is `sonatype-oss-release`.
-
-`mvn release:clean release:prepare release:perform -Psonatype-oss-release -Darguments="-DskipTests -Dbt.qa.skip=true -Dbt.owasp.skip=true"`
-
+```
+mvn release:clean release:prepare release:perform -Psonatype-oss-release -Darguments="-DskipTests -Dbt.qa.skip=true -Dbt.owasp.skip=true"
+```
 _For smaller projects you may wish to omit `-Darguments`_
 
 Tests can be skipped because they are run prior to any pull request being merged.
