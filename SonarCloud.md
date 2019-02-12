@@ -1,6 +1,6 @@
 # Setting up GitHub, Travis-ci and SonarCloud
 
-## Link GitHub and SonarCloud
+## Integrate GitHub and SonarCloud
 - Log into [SonarCloud](https://sonarcloud.io) with your GitHub account
 - Create a new organization for your team under [Account -> Organisations](https://sonarcloud.io/account/organizations). The `key` of the organization will be used in the `travis.yml`.
 - Install [SonarCloud GitHub Application](https://github.com/apps/sonarcloud) on your [GitHub Organization](https://help.github.com/articles/about-organizations/).
@@ -8,7 +8,10 @@
 
 Note - SonarCloud currently does not trigger analyses automatically. It's up to you to launch them inside your existing CI scripts. Installing the application on your organization just removes the need to configure a user token on SonarCloud for the pull request decoration. Automatic analysis is coming.
 
-## Link Repo Travis-ci and SonarCloud
+## Integrate GitHub Repo and Travis-ci
+- It is very easy to integrate GitHub and Travis-ci by installing the [Travis-ci GitHub Application](https://github.com/marketplace/travis-ci). Follow the instructions at [Travis-ci Tutorial](https://docs.travis-ci.com/user/tutorial/).
+
+## Integrate GitHub Repo and SonarCloud via Travis-ci
 - Log into [SonarCloud](https://sonarcloud.io) with GitHub account
 - Create a new project under [Administration -> Projects Management](https://sonarcloud.io/organizations/bordertech-github/projects_management). The `key` of the project will be used in the repo's `travis.yml`.
 - Define the `sonarcloud addon` in the repo's `travis.yml` (example below)
@@ -43,3 +46,4 @@ travis encrypt --com <access-token>
 - https://docs.travis-ci.com/user/sonarcloud/
 - https://sonarcloud.io/documentation/integrations/github/
 - https://docs.travis-ci.com/user/encryption-keys/#usage
+- https://docs.travis-ci.com/user/tutorial/
