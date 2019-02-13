@@ -27,7 +27,7 @@ script:
   - mvn package sonar:sonar -Dsonar.projectKey="sonarcloud_project_key"
 ```
 
-### Encrypt sonarcloud access token
+### Encrypt SonarCloud access token
 - Create SonarCloud access token for the project under [Account -> Security](https://sonarcloud.io/account/security/). 
 - Encrypt access token via Travis CLI (sample commands below). Travis encrypts the token for a specific repo. This is done by running the encryption command in the repo's project directory.
 - Copy encrypted text into travis.yml
