@@ -25,7 +25,7 @@ Global property for QA tools:
 
 - `bt.qa.skip`, default `true`: global switch for common QA plugin skip properties (see below)
 
-Individual properties to override global property:
+Individual properties to override QA tools:
 
 - `checkstyle.skip`, default `true`: property to skip checkstyle plugin
 - `spotbugs.skip`, default `true`: property to skip spotbugs plugin
@@ -47,7 +47,7 @@ Check the following:
 
 ### Plugins used in QA Parent
 
-Refer to the plugins for other property overrides:-
+Refer to the plugins for all override details:
 
 - [Checkstyle plugin](https://maven.apache.org/plugins/maven-checkstyle-plugin/checkstyle-mojo.html)
 - [PMD plugin](https://maven.apache.org/plugins/maven-pmd-plugin/)
@@ -57,6 +57,3 @@ Refer to the plugins for other property overrides:-
 - [JaCoCo plugin](https://www.eclemma.org/jacoco/trunk/doc/maven.html)
 - [Surefire plugin](https://maven.apache.org/surefire/maven-surefire-plugin)
 - [Version checker plugin](https://www.mojohaus.org/versions-maven-plugin)
-
-
-
