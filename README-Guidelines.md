@@ -6,8 +6,8 @@ A project's README maybe the only file a potential user may ever read. Therefore
 
 A README should at least provide:
 
-- What is the project?
-- Why use the project?
+- What is the project
+- Why use the project
 - Getting started
 - Features
 - Configuration
