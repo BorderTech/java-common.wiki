@@ -11,6 +11,7 @@ A README should at least provide:
 - Getting started
 - Features
 - Configuration
+- How to build
 - Contributing
 
 # Useful Links
