@@ -22,7 +22,7 @@ mvn sonar:sonar
  -Dsonar.projectKey=YOUR_PROJECT_KEY
  -Dsonar.organization=YOUR_ORGANIZATION_KEY
  -Dsonar.host.url=https://sonarcloud.io
- -Dsonar.long=YOUR_ACCESS_TOKEN
+ -Dsonar.login=YOUR_ACCESS_TOKEN
 ```
 
 ## Integrate GitHub and Travis-ci
