@@ -4,7 +4,7 @@ The checkstyle plugin is configured to use [bordertech/bt-checkstyle.xml](https:
 
 The overrides are based on making the config as close as possible to the default code style used by the 3 main IDEs [IntelliJ](https://www.jetbrains.com/idea/), [Netbeans](https://netbeans.apache.org/) and [Eclipse](https://www.eclipse.org/ide/).
 
-As there are some variations between the IDEs, the following settings should be checked:
+As there are some variations between the IDEs, the following settings may need to be checked:
 - Line length of `150` characters
 - `TAB` indenting
 - Auto reformat code on save
