@@ -81,7 +81,7 @@ More information on workflow is available [here](https://github.com/BorderTech/j
 
 Three release goals are needed and you should ensure you activate the correct profile in your settings.xml. For example if your profile is `sonatype-oss-release`.
 ```
-mvn release:clean release:prepare release:perform -Psonatype-oss-release -Darguments="-DskipTests -Dbt.qa.skip=true -Ddependency-check.skip=true"
+mvn release:clean release:prepare release:perform -Psonatype-oss-release -Darguments="-Pquick-build"
 ```
 _For smaller projects you may wish to omit `-Darguments`_
 
@@ -93,12 +93,12 @@ The release process clones WComponents from GitHub to ensure that the clean code
 The mvn release commands will have created a staging repository in [sonatype]. This needs to be `released` into the central repository.
 
 Steps to Release the Deployment:-
-- Login into https://oss.sonatype.org/
+- Login at https://central.sonatype.com/
 - Locate and Examine the `comgithubbordertech-*` repository under `Staging Repository`
 - Select the repository and click `Close` action
 - Select the repository and click `Release` action
 
-Refer to http://central.sonatype.org/pages/releasing-the-deployment.html for more detail.
+Refer to https://central.sonatype.com for more detail.
 
 ## Pull Request
 
